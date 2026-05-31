@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca581ccf0d2420c43b93ba78ed6d021c, type: 3}
+  m_Name: AssetTiiles
+  m_EditorClassIdentifier: 
+  entries:
+  - key: StartTile
+    tile: {fileID: 11400000, guid: bef81a6784a609d4b94050769f394948, type: 2}
+    prefab: {fileID: 0}
+  - key: EndTile
+    tile: {fileID: 11400000, guid: d15b22080ec94f2448815867a6f9bc40, type: 2}
+    prefab: {fileID: 0}
+  - key: MonsterTile
+    tile: {fileID: 11400000, guid: bc08ee7e5a549054dbb8633d6fac3477, type: 2}
+    prefab: {fileID: 0}
+  - key: TreasureTile
+    tile: {fileID: 11400000, guid: 02f0a7ef6e5f28e4cb24c9c83ec404bf, type: 2}
+    prefab: {fileID: 0}
+  - key: ShopItem
+    tile: {fileID: 11400000, guid: cb86fc01e44a24c44be975d92ce2321b, type: 2}
+    prefab: {fileID: 0}
+  - key: DefaultBlock
+    tile: {fileID: 11400000, guid: a581f41cb5853274ba49fe0a587eae40, type: 2}
+    prefab: {fileID: 0}
+  - key: LeftBlock
+    tile: {fileID: 11400000, guid: 875ca76c6f9427243ad7e1a46b8959db, type: 2}
+    prefab: {fileID: 0}
+  - key: RightBlock
+    tile: {fileID: 11400000, guid: 0cebbf698cd53ab4d87142321974df43, type: 2}
+    prefab: {fileID: 0}
+  - key: UpBlock
+    tile: {fileID: 11400000, guid: c4ae531e90543dd4b857085038ad43de, type: 2}
+    prefab: {fileID: 0}
+  - key: DownBlock
+    tile: {fileID: 11400000, guid: ff24e03d1f6f7b7409a429650cc64879, type: 2}
+    prefab: {fileID: 0}

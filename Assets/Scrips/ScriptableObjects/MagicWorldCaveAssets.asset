@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8aad228106aa02347b4b3824c9336745, type: 3}
+  m_Name: MagicWorldCaveAssets
+  m_EditorClassIdentifier: 
+  WorldDefaultBlock: {fileID: 11400000, guid: 0fcc865a6be34be44854b66bbc168a35, type: 2}
+  StartDoor: {fileID: 1000062761737217076, guid: f6e918ca028996a41ae48dae9a38ae75, type: 3}
+  ExitDoor: {fileID: 5917707262397208459, guid: 04377cd7bf1927447b4245f2853c6c8f, type: 3}
