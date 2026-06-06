@@ -13,7 +13,7 @@ public class LupinMainScript : MonoBehaviour
     //Main Player Components values
     [Header("Referencees")]
     [Space(5)]
-    [SerializeField] private Rigidbody2D LupinBody;
+    public Rigidbody2D LupinBody;
     [SerializeField] private Animator LupinAnimator;
     [SerializeField] private SpriteRenderer LupinSprite;
     [SerializeField] private BoxCollider2D PlayerMainHitbox;
