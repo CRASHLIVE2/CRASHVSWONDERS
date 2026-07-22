@@ -18,13 +18,13 @@ public class rene : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+        saltar();
     }
 
      void FixedUpdate()
     {
        movimiento();
-       saltar();
+       
     }
 
     void movimiento()
