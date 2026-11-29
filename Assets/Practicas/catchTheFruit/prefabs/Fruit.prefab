@@ -182,5 +182,5 @@ MonoBehaviour:
   fallingSpeed: 0
   rigidBody2DFruit: {fileID: 0}
   min_speed: 1
-  max_speed: 2
+  max_speed: 5
   gameManager: {fileID: 0}
